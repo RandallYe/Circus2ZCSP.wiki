@@ -5,11 +5,12 @@ Welcome to the Circus2ZCSP wiki!
 3. [How to use Circus2ZCSP?](#how)
 4. [The context of Circus2ZCSP in my research?](#context)
 5. [[How to build Circus2ZCSP?|How-to-build-Circus2ZCSP?]]
+6. [[Design|Design]]
 
 ### <a name="what"></a>What's Circus2ZCSP?
 Circus2ZCSP is a translator to link a [Circus](https://www.cs.york.ac.uk/circus/) model to a CSP || Z model which is finally model-checked by [ProB](https://www3.hhu.de/stups/prob/index.php/Main_Page). Actually Z is translated into internal B by ProZ, a translator from Z to B in ProB. So eventually it is a CSP || B model. The theory behind is published in this paper: [Model checking of state-rich formalism Circus by linking to CSP || B](http://link.springer.com/article/10.1007/s10009-015-0402-1)
 
-### <a name="what"></a>How to use Circus2ZCSP?
+### <a name="how"></a>How to use Circus2ZCSP?
 - `$ java -jar circus2zcsp-ass-20160630.jar`
 
         usage: java -jar circus2zcsp.jar spec.tex [spec1.tex [...]] [-d] [-v] [-V]
