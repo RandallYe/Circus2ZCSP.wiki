@@ -2,7 +2,7 @@ Welcome to the Circus2ZCSP wiki!
 
 1. [What's Circus2ZCSP?](#what)
 2. [[Release notes|Release-Notes]]
-3. [How to use Circus2ZCSP?|Usage]
+3. [[How to use Circus2ZCSP?|Usage]]
 4. [The context of Circus2ZCSP in my research?](#context)
 5. [[How to build Circus2ZCSP?|How-to-build-Circus2ZCSP?]]
 6. [[Design|Design]]
